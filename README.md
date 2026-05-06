@@ -24,5 +24,7 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/ВАШ_НИК/skud-diploma.git
-   cd skud-diploma
+
+venv\Scripts\activate  # Windows
+pip install -r requirements.txt
+python main.py
