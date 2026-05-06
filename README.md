@@ -23,8 +23,8 @@
 ## 📦 Установка
 
 1. Клонируйте репозиторий:
-   ```bash
 
+```bash
 venv\Scripts\activate  # Windows
 pip install -r requirements.txt
 python main.py
